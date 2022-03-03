@@ -1,0 +1,1 @@
+[[https://github.com/Asu4ni/CitiesSkylines-FPSCamera/blob/main/images/banner.svg|alt=First Person Camera mod banner]]
