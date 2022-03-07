@@ -31,4 +31,4 @@ Hold down `Left Ctrl`  [_CursorToggle_] to show/hide the _cursor_.
 - Users can **_rotate_** camera when _cursor_ is **hidden**.
 - Users can interact with UI when _cursor_ is shown.
 
-By DEFAULT, _cursor_ is **hidden** in [[Free-Camera|Camera Mode#Free-Camera Mode]] Mode but shown for other modes.
+By DEFAULT, _cursor_ is **hidden** in [[Free-Camera|Camera Mode#Free-Camera Mode]] Mode but shown for the other modes.
