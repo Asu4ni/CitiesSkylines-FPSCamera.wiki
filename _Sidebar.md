@@ -3,6 +3,7 @@
 * [[Camera Mode]]
 * [[Game Controls]]
 * [[Configurations]]
+* [[Troubleshooting]]
 
 ---
 ## [[Developer Guide]]

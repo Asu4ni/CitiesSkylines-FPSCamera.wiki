@@ -6,3 +6,4 @@ Please check the following pages for all the information:
 * [[Camera Mode]]: introduction for all camera modes offered by the mod.
 * [[Game Controls]]: instructions on keyboard and mouse controls for the mod.
 * [[Configurations]]: detailed descriptions of all configurable options.
+* [[Troubleshooting]]: when encountering problems using the mod.

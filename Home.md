@@ -4,8 +4,8 @@ This is a [Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=276424366
 
 It is a lightweight mod that attaches an extra **Camera Controller** to the original [Cities: Skylines](https://www.citiesskylines.com) game so that users can view their cities in first person perspective.
 
-<img src="https://github.com/Asu4ni/CitiesSkylines-FPSCamera/blob/main/images/image1.png" width="38%" />
-<img src="https://github.com/Asu4ni/CitiesSkylines-FPSCamera/blob/main/images/image6.png" width="44%" />
+<img src="https://github.com/Asu4ni/CitiesSkylines-FPSCamera/blob/main/images/image1.png" width="45%" />
+<img src="https://github.com/Asu4ni/CitiesSkylines-FPSCamera/blob/main/images/image4.png" width="45%" />
 
 ## The Mod offers:
 * [[Free-Camera Mode|Camera Mode#Free-Camera Mode]]: walk around the city freely.
