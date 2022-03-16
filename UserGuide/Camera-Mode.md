@@ -12,7 +12,7 @@ In Follow Mode, the camera follows the view of the selected person or vehicle.
 - After clicking on any citizen, tourist, or driving vehicles, click on the button with a camera icon at the bottom right of the Info panel to start. (see the yellow arrow in the image below)
 - Use [[keyboard controls|Game Controls#Movement Controls]] to adjust the camera position.
 - Use [[mouse controls|Game Controls#Camera Controls]] to look around (while [[cursor is hidden|Game Controls#Cursor Visibility]]).
-- Info panel at the top of the screen show related information about the target such as the current traveling speed.
+- Info panel at the top of the screen shows related information about the target such as the current traveling speed.
 - Use `Esc` or `` ` `` to exit the mode.
 
 ![InfoPanel](https://raw.githubusercontent.com/wiki/Asu4ni/CitiesSkylines-FPSCamera/images/PanelInstruction.png)

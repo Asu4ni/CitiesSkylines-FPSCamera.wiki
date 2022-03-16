@@ -18,7 +18,6 @@ Press `` ` `` (`BackQuote`) [_CamToggle_] to switch on/off First Person Camera.
 
 ### Rotation
 Use **mouse move** to _rotate_ camera direction. (while the **[cursor is hidden](#Cursor-Visibility)**)
-> By DEFAULT in [[Follow|Camera Mode#Follow Mode]] and [[Walk-Through|Camera Mode#Walk-Through Mode]] Mode, rotating camera (looking around) requires holding down `Left Ctrl`  [_CursorToggle_] first to hide [_cursor_](#Cursor-Visibility).
 
 ### Zooming
 Use **scroll wheel** to _zoom_ in/out.
@@ -32,4 +31,4 @@ Hold down `Left Ctrl`  [_CursorToggle_] to toggle _cursor_ visibility (show/hide
 - Users can **_rotate_** camera when _cursor_ is **hidden**.
 - Users can interact with UI when _cursor_ is shown.
 
-> By DEFAULT, _cursor_ is **hidden** in [[Free-Camera|Camera Mode#Free-Camera Mode]] Mode but shown for the other modes.
+> By DEFAULT, _cursor_ is **hidden**.
