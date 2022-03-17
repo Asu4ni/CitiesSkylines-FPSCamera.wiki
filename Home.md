@@ -14,8 +14,6 @@ It is a lightweight mod that attaches an extra **Camera Controller** to the orig
 
 ***
 
-For normal players, please refer to [[User Guide]]
-
-For people interested in contributing or understanding how it works, please refer to [[Developer Guide]]
-
-Use the on [Issues](https://github.com/Asu4ni/CitiesSkylines-FPSCamera/issues) and [Discussions](https://github.com/Asu4ni/CitiesSkylines-FPSCamera/discussions) tabs for bug reports, feature requests, general suggestions, etc.
+- For normal players, please refer to [[User Guide]].
+- For people interested in contributing or understanding how it works, please refer to [[Developer Guide]].
+- Use the on [Issues](https://github.com/Asu4ni/CitiesSkylines-FPSCamera/issues) and [Discussions](https://github.com/Asu4ni/CitiesSkylines-FPSCamera/discussions) tabs for bug reports, feature requests, general suggestions, etc.
