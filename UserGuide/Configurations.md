@@ -2,14 +2,18 @@ Configurations for the Mod can be modified either in the in-game panel or in the
 > under construction
 
 ### Camera Rotation Sensitivity
+### Camera Field of View
 ### Smooth Transition
 ### Key Mappings
 
-## Free Camera Mode options
+## [[Free-Camera|Camera Mode#Free-Camera Mode]] mode options
 ### Ground Clipping Option
 - None:
 - SnapToGround:
 - PreventClip [default]:
+
+## [[Walk-Through|Camera Mode#Walk-Through Mode]] mode options
+### Manual Target Switch
 
 ### Technical
 

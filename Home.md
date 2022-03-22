@@ -8,9 +8,9 @@ It is a lightweight mod that attaches an extra **Camera Controller** to the orig
 <img src="https://github.com/Asu4ni/CitiesSkylines-FPSCamera/blob/main/images/image4.png" width="45%" />
 
 ## The Mod offers:
-* [[Free-Camera Mode|Camera Mode#Free-Camera Mode]]: walk around the city freely.
-* [[Follow Mode|Camera Mode#Follow Mode]]: follow any citizens/vehicles in the city.
-* [[Walk-Through Mode|Camera Mode#Walk-Through Mode]]: randomly follow citizens/vehicles in the city.
+* [[Free-Camera mode|Camera Mode#Free-Camera Mode]]: walk around the city freely.
+* [[Follow mode|Camera Mode#Follow Mode]]: follow any citizens/vehicles in the city.
+* [[Walk-Through mode|Camera Mode#Walk-Through Mode]]: randomly follow citizens/vehicles in the city.
 
 ***
 
