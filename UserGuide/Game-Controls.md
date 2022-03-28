@@ -16,6 +16,8 @@ Press `` ` `` (`BackQuote`) [_CamToggle_] to switch on/off First Person Camera.
 > - In [[Free-Camera|Camera Mode#Free-Camera Mode]] mode, these controls change the position of the camera.
 > - In [[Follow|Camera Mode#Follow Mode]] and [[Walk-Through|Camera Mode#Walk-Through Mode]] mode, these controls change the offset of the target view.
 
+- In [[Free-Camera|Camera Mode#Free-Camera Mode]] mode, press `E` [_AutoMoving_] to toggle Auto moving, which moves the camera forward automatically.
+
 ### Rotation
 Use **mouse move** to _rotate_ camera direction. (while the **[cursor is hidden](#Cursor-Visibility)**)
 

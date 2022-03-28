@@ -2,6 +2,7 @@
 * [[Getting Started]]
 * [[Camera Mode]]
 * [[Game Controls]]
+* [[User Interface]]
 * [[Configurations]]
 * [[Troubleshooting]]
 
