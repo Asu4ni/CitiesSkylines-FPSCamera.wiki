@@ -24,6 +24,7 @@ Use **mouse move** to _rotate_ camera direction. (while the **[cursor is hidden]
 ### Zooming
 Use **scroll wheel** to _zoom_ in/out.
 > The action actually changes the _FOV_ (field of view) of the camera.
+
 ### Reset
 Press `BackSpace`  [_CamReset_] or click **mouse _middle_ button** to reset the camera back to default setting.
 
@@ -31,8 +32,10 @@ Camera default setting:
 - Position: set to the initial position with zero offset.
 - Angle/Rotation: look horizontally to the front.
 - Zooming: set to the initial _[field of view](#Zooming)_ (which is [[configurable|Configurations#Camera Field of View]])
-
 > In [[Free-Camera|Camera Mode#Free-Camera Mode]] mode, it only resets the zooming level.
+
+- In [[Follow|Camera Mode#Follow Mode]] and [[Walk-Through|Camera Mode#Walk-Through Mode]] mode, press `Backslash` (`\`) to save the current camera setting (position offset & angle) as the default.
+> Each kind of vehicle or human has its own default camera setting.
 
 ## Cursor Visibility
 Hold down `Left Ctrl`  [_CursorToggle_] to toggle _cursor_ visibility (show/hide the _cursor_).
