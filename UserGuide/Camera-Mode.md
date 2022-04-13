@@ -4,7 +4,7 @@
 Free-Camera mode allows user to view the city freely from a first-person perspective.
 - Press `` ` `` (`BackQuote`) to toggle Free-Camera mode on/off.
 - [[Navigate|Game Controls#Movement Controls]] the city freely using mouse (rotate) and keys (move).
-- Press `E` to toggle Auto moving, which moves the camera forward automatically.
+- Press `E` to toggle Auto moving, which moves the camera forward automatically. Hold down `Mouse Secondary` button to pause the movement.
 - The [[setting|Configurations#Ground Clipping Option]] can be changed so that the camera is prevented from getting under ground, or being forced to stick just above ground.
 - Press `Esc` or `` ` `` to exit the mode.
 
